@@ -1,11 +1,12 @@
-package samarax
+package saramax
 
 import (
 	"context"
 	"encoding/json"
+	"time"
+
 	"github.com/IBM/sarama"
 	"github.com/PenguinLQ/webkit/pkg/logger"
-	"time"
 )
 
 type BatchHandler[T any] struct {
